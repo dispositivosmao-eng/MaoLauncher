@@ -1,6 +1,1 @@
-{
-  "versionCode": 11,
-  "versionName": "5.6",
-  "notes": "Radio: buscador por nombre o ciudad, todas las regiones, favoritas y Mis emisoras.",
-  "apk": "Mao-Launcher.apk"
-}
+{"versionCode": 12, "versionName": "5.7", "notes": "Nueva tienda Mao Apps (icono de la bolsa en el dock).", "apk": "Mao-Launcher.apk"}

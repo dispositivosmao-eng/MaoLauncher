@@ -1,0 +1,94 @@
+{
+ "apps": [
+  {
+   "nombre": "Visor TV",
+   "paquete": "com.maogordillo.visortv",
+   "versionCode": 1,
+   "apk": "https://dispositivosmao-eng.github.io/Visor_TV/Visor-TV.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/visortv.png"
+  },
+  {
+   "nombre": "Navidad en Casa",
+   "paquete": "com.maogordillo.navidad",
+   "versionCode": 2,
+   "apk": "https://dispositivosmao-eng.github.io/Navidad_en_casa/Navidad-en-Casa-v2.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/navidad.png"
+  },
+  {
+   "nombre": "App Eventos",
+   "paquete": "com.deporagenda.ec",
+   "versionCode": 2,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/App_Eventos.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/eventos.png"
+  },
+  {
+   "nombre": "Cobalt",
+   "paquete": "io.gh.reisxd.tizentube.cobalt",
+   "versionCode": 203,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/cobaltYT.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/cobalt.png"
+  },
+  {
+   "nombre": "EpicTV",
+   "paquete": "com.streamapp.mirror.tele",
+   "versionCode": 187,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/EpicTV-tele.apk"
+  },
+  {
+   "nombre": "FilmPlus",
+   "paquete": "com.dpsteam.filmplus",
+   "versionCode": 6,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/FilmPlus.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/filmplus.png"
+  },
+  {
+   "nombre": "GeeSports",
+   "paquete": "com.live.geesports",
+   "versionCode": 11,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/GeeSports.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/geesports.png"
+  },
+  {
+   "nombre": "GoPlus TV",
+   "paquete": "com.golite.gnulatv",
+   "versionCode": 38,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/GoPlusTV.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/goplus.png"
+  },
+  {
+   "nombre": "Player Pro",
+   "paquete": "live.playerpro",
+   "versionCode": 8,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/PLayer.Pro.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/playerpro.png",
+   "nota": "Acceso: Servidor plpro.org, Usuario p, Password p"
+  },
+  {
+   "nombre": "PuertaSporTV",
+   "paquete": "com.puertasport.tv.tvnativo",
+   "versionCode": 52,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/PuertaSporTV.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/puerta.png"
+  },
+  {
+   "nombre": "RetroJuegos",
+   "paquete": "com.example.retrojuegos",
+   "versionCode": 5,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/RetroJuegos.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/retro.png"
+  },
+  {
+   "nombre": "Downloader",
+   "paquete": "com.saltamontes.downloader",
+   "versionCode": 9,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/Saltamontes.Downloader.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/downloader.png"
+  },
+  {
+   "nombre": "YouTube TV",
+   "paquete": "com.youtubetv.x1x",
+   "versionCode": 203,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/YouTube_TV.apk"
+  }
+ ]
+}
