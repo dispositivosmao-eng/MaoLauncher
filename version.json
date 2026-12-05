@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "5.3",
-  "notes": "Cuadrícula más pequeña (5 por fila), dock fijo abajo sin solapes y barra superior más compacta.",
+  "versionCode": 10,
+  "versionName": "5.5",
+  "notes": "Radio online en segundo plano. Marco de foco completo, dock alineado y sin botón +.",
   "apk": "Mao-Launcher.apk"
 }
