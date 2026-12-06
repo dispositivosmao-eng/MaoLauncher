@@ -3,7 +3,7 @@
   {
    "nombre": "Mao Launcher",
    "paquete": "mao.launcher",
-   "versionCode": 13,
+   "versionCode": 14,
    "apk": "https://dispositivosmao-eng.github.io/MaoLauncher/Mao-Launcher.apk",
    "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/maolauncher.png"
   },
