@@ -1,1 +1,1 @@
-{"versionCode": 18, "versionName": "6.1", "notes": "Nuevo botón de descarga por código en la barra de arriba (junto al de actualizar): escribes el número, te enseña a dónde lleva y lo descarga para instalarlo. Se instala encima de la versión 6.0 sin desinstalar.", "apk": "Mao-Launcher.apk"}
+{"versionCode": 19, "versionName": "6.2", "notes": "Descarga por código mejorada: al terminar te sale Instalar (o Abrir), los archivos se guardan y puedes verlos en Archivos descargados para instalarlos o borrarlos. Se instala encima de la versión anterior.", "apk": "Mao-Launcher.apk"}
