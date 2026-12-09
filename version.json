@@ -1,1 +1,1 @@
-{"versionCode": 24, "versionName": "6.7", "notes": "Canales de TV: un toque cambia un solo canal, el reproductor espera mas antes de rendirse y muestra Cargando el canal. Se instala encima de la version anterior.", "apk": "Mao-Launcher.apk"}
+{"versionCode": 25, "versionName": "6.8", "notes": "Los canales de TV usan DNS de Cloudflare (con respaldo al DNS normal). Se instala encima de la version anterior.", "apk": "Mao-Launcher.apk"}
