@@ -1,1 +1,1 @@
-{"versionCode": 25, "versionName": "6.8", "notes": "Los canales de TV usan DNS de Cloudflare (con respaldo al DNS normal). Se instala encima de la version anterior.", "apk": "Mao-Launcher.apk"}
+{"versionCode": 26, "versionName": "6.9", "notes": "Reproductor de canales mas rapido: arranque con calidad moderada, cambio de canal sin reiniciar el reproductor, DNS en cache y canales vecinos precargados, y aviso claro si un canal esta bloqueado. Se instala encima de la version anterior.", "apk": "Mao-Launcher.apk"}
