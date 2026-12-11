@@ -1,5 +1,6 @@
 {
  "apps": [
+  {"nombre": "Visor TV Navegador", "paquete": "com.maogordillo.visortv.browser", "versionCode": 3, "apk": "https://dispositivosmao-eng.github.io/Visor_TV/navegador/Visor-TV-Navegador-v1.2.apk", "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/visortv.png"},
   {
    "nombre": "Mao Launcher",
    "paquete": "mao.launcher",
