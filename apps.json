@@ -99,10 +99,10 @@
    "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/YouTube_TV.apk"
   },
    {
-     "nombre": "Melo TV 1.5.0",
+     "nombre": "Melo TV 1.5.0-tv.1",
      "paquete": "in.melo.tv",
-     "versionCode": 12,
-     "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/melo-tv-v1.5.0/Melo-TV-v1.5.0.apk",
+     "versionCode": 13,
+     "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/melo-tv-v1.5.0-tv.1/Melo-TV-v1.5.0-tv.1.apk",
      "icono": ""
    }
   ,
