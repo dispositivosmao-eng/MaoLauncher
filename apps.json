@@ -113,6 +113,12 @@
      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/NX-Xuper-Hydra-4.99.20.apk",
      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/xuper.png",
      "nota": "Requiere cuenta Xuper (vinculacion gratis con QR desde el perfil)"
-   }
+   },
+  {
+   "nombre": "Kino TV",
+   "paquete": "com.arkiv.player.light",
+   "versionCode": 1419,
+   "apk": "https://github.com/kinotvapp/kino-light/releases/download/v0.9.99/kino.apk"
+  }
  ]
 }
