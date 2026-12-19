@@ -1,6 +1,5 @@
 {
  "apps": [
-  {"nombre": "Maogram", "paquete": "com.maogordillo.maogram", "versionCode": 1, "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/Maogram.apk"},
   {
    "nombre": "Mao Launcher",
    "paquete": "mao.launcher",
