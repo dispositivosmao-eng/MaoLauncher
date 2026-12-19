@@ -1,19 +1,11 @@
 {
  "apps": [
-  {"nombre": "Visor TV Navegador", "paquete": "com.maogordillo.visortv.browser", "versionCode": 3, "apk": "https://dispositivosmao-eng.github.io/Visor_TV/navegador/Visor-TV-Navegador-v1.2.apk", "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/visortv.png"},
   {
    "nombre": "Mao Launcher",
    "paquete": "mao.launcher",
    "versionCode": 14,
    "apk": "https://dispositivosmao-eng.github.io/MaoLauncher/Mao-Launcher.apk",
    "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/maolauncher.png"
-  },
-  {
-   "nombre": "Visor TV",
-   "paquete": "com.maogordillo.visortv",
-   "versionCode": 1,
-   "apk": "https://dispositivosmao-eng.github.io/Visor_TV/Visor-TV.apk",
-   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/visortv.png"
   },
   {
    "nombre": "Navidad en Casa",
