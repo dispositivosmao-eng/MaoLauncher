@@ -1,4 +1,5 @@
 [
   {"name": "Game Zone", "url": "https://classicgamezone.com/es", "bridge": null},
-  {"name": "PlayFlickz", "url": "https://playflickz.com/", "bridge": null, "icon": "https://playflickz.com/icon-180.png"}
+  {"name": "PlayFlickz", "url": "https://playflickz.com/", "bridge": null, "icon": "https://playflickz.com/icon-180.png"},
+  {"name": "PadConsole", "url": "https://padconsole.com/", "bridge": null, "icon": "https://padconsole.com/apple-touch-icon.png"}
 ]
