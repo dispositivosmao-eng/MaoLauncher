@@ -7,11 +7,11 @@
       "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/Maogram.apk"
     },
     {
-      "nombre": "Mao Launcher",
-      "paquete": "mao.launcher",
-      "versionCode": 14,
-      "apk": "https://dispositivosmao-eng.github.io/MaoLauncher/Mao-Launcher.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/maolauncher.png"
+      "nombre": "Mao Launcher Plus",
+      "paquete": "mao.launchtv",
+      "versionCode": 91,
+      "apk": "https://github.com/dispositivosmao-eng/MaoLauncherPlus/releases/latest/download/Mao-Launcher-Plus.apk",
+      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/maolauncherplus.png"
     },
     {
       "nombre": "Navidad en Casa",
