@@ -1,121 +1,155 @@
 {
-  "apps": [
-    {
-      "nombre": "Maogram",
-      "paquete": "com.maogordillo.maogram",
-      "versionCode": 88,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/Maogram.apk"
-    },
-    {
-      "nombre": "Mao Launcher Plus",
-      "paquete": "mao.launchtv",
-      "versionCode": 91,
-      "apk": "https://github.com/dispositivosmao-eng/MaoLauncherPlus/releases/latest/download/Mao-Launcher-Plus.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/maolauncherplus.png"
-    },
-    {
-      "nombre": "Navidad en Casa",
-      "paquete": "com.maogordillo.navidad",
-      "versionCode": 2,
-      "apk": "https://dispositivosmao-eng.github.io/Navidad_en_casa/Navidad-en-Casa-v2.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/navidad.png"
-    },
-    {
-      "nombre": "App Eventos",
-      "paquete": "com.deporagenda.ec",
-      "versionCode": 2,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/App_Eventos.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/eventos.png"
-    },
-    {
-      "nombre": "Cobalt",
-      "paquete": "io.gh.reisxd.tizentube.cobalt",
-      "versionCode": 203,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/cobaltYT.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/cobalt.png"
-    },
-    {
-      "nombre": "EpicTV",
-      "paquete": "com.streamapp.mirror.tele",
-      "versionCode": 187,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/EpicTV-tele.apk"
-    },
-    {
-      "nombre": "FilmPlus",
-      "paquete": "com.dpsteam.filmplus",
-      "versionCode": 6,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/FilmPlus.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/filmplus.png"
-    },
-    {
-      "nombre": "GeeSports",
-      "paquete": "com.live.geesports",
-      "versionCode": 11,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/GeeSports.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/geesports.png"
-    },
-    {
-      "nombre": "GoPlus TV",
-      "paquete": "com.golite.gnulatv",
-      "versionCode": 38,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/GoPlusTV.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/goplus.png"
-    },
-    {
-      "nombre": "Player Pro",
-      "paquete": "live.playerpro",
-      "versionCode": 8,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/PLayer.Pro.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/playerpro.png",
-      "nota": "Acceso: Servidor plpro.org, Usuario p, Password p"
-    },
-    {
-      "nombre": "PuertaSporTV",
-      "paquete": "com.puertasport.tv.tvnativo",
-      "versionCode": 52,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/PuertaSporTV.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/puerta.png"
-    },
-    {
-      "nombre": "RetroJuegos",
-      "paquete": "com.example.retrojuegos",
-      "versionCode": 5,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/RetroJuegos.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/retro.png"
-    },
-    {
-      "nombre": "Downloader",
-      "paquete": "com.saltamontes.downloader",
-      "versionCode": 9,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/Saltamontes.Downloader.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/downloader.png"
-    },
-    {
-      "nombre": "YouTube TV",
-      "paquete": "com.youtubetv.x1x",
-      "versionCode": 203,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/YouTube_TV.apk"
-    },
-    {
-      "nombre": "Melo TV 1.5.0-tv.2",
-      "paquete": "in.melo.tv",
-      "versionCode": 14,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/melo-tv-v1.5.0-tv.2/Melo-TV-v1.5.0-tv.2.apk",
-      "icono": ""
-    },
-    {
-      "nombre": "Xuper Hydra",
-      "paquete": "com.netxxus.hydra.v49920",
-      "versionCode": 49920,
-      "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/NX-Xuper-Hydra-4.99.20.apk",
-      "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/xuper.png",
-      "nota": "Requiere cuenta Xuper (vinculacion gratis con QR desde el perfil)"
-    },
-    {
-      "nombre": "Kino TV",
-      "paquete": "com.arkiv.player.light",
-      "versionCode": 1419,
-      "apk": "https://github.com/kinotvapp/kino-light/releases/download/v0.9.99/kino.apk"
-    }
-  ]
+ "apps": [
+  {
+   "nombre": "Maogram",
+   "paquete": "com.maogordillo.maogram",
+   "versionCode": 88,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/Maogram.apk",
+   "sha256": "b1edd73cf921ee55588ee698f93feafd431c1f1821286d13f9ff37a7502261ec",
+   "size": 35919868
+  },
+  {
+   "nombre": "Mao Launcher Plus",
+   "paquete": "mao.launchtv",
+   "versionCode": 101,
+   "apk": "https://github.com/dispositivosmao-eng/MaoLauncherPlus/releases/download/v6.84/Mao-Launcher-Plus.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/maolauncherplus.png",
+   "sha256": "f6c5b851d805aba401e6bfaf2d3599d0f70b4349604f7cc675932d5206dcfdf9",
+   "size": 4655346
+  },
+  {
+   "nombre": "Navidad en Casa",
+   "paquete": "com.maogordillo.navidad",
+   "versionCode": 2,
+   "apk": "https://dispositivosmao-eng.github.io/Navidad_en_casa/Navidad-en-Casa-v2.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/navidad.png",
+   "sha256": "b3902c8193de519e616f13878d07dc5ab46d12820dac97ff00067abe29014f77",
+   "size": 25150
+  },
+  {
+   "nombre": "App Eventos",
+   "paquete": "com.deporagenda.ec",
+   "versionCode": 2,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/App_Eventos.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/eventos.png",
+   "sha256": "4f3d98dc740b4c1c68b36cceccdeeac827967d160d4eda7056946f6b957a4273",
+   "size": 24378253
+  },
+  {
+   "nombre": "Cobalt",
+   "paquete": "io.gh.reisxd.tizentube.cobalt",
+   "versionCode": 203,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/cobaltYT.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/cobalt.png",
+   "sha256": "72a3527f520db3a1b414916ad96481244e451c41e272ae33344ae5e79abb37dd",
+   "size": 80570825
+  },
+  {
+   "nombre": "EpicTV",
+   "paquete": "com.streamapp.mirror.tele",
+   "versionCode": 187,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/EpicTV-tele.apk",
+   "sha256": "e3d01377f3d1ae975f979473a1785a3c09415874298407a05a35b1fd57fed756",
+   "size": 17519154
+  },
+  {
+   "nombre": "FilmPlus",
+   "paquete": "com.dpsteam.filmplus",
+   "versionCode": 6,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/FilmPlus.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/filmplus.png",
+   "sha256": "f69aa05438b66c350e7fa350ff6cd89b51cefe5d06d1d4d24abe6bd34a1222da",
+   "size": 9604935
+  },
+  {
+   "nombre": "GeeSports",
+   "paquete": "com.live.geesports",
+   "versionCode": 11,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/GeeSports.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/geesports.png",
+   "sha256": "eda61be4d73cfd5e1753327889b5f95802c1b2b444d4471cde3ee8a722262130",
+   "size": 12049781
+  },
+  {
+   "nombre": "GoPlus TV",
+   "paquete": "com.golite.gnulatv",
+   "versionCode": 38,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/GoPlusTV.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/goplus.png",
+   "sha256": "5428b879955e8c86c6b4f210ad729351a042f4bbd3d366b534bc428dbf3f5b62",
+   "size": 48590483
+  },
+  {
+   "nombre": "Player Pro",
+   "paquete": "live.playerpro",
+   "versionCode": 8,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/PLayer.Pro.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/playerpro.png",
+   "nota": "Acceso: Servidor plpro.org, Usuario p, Password p",
+   "sha256": "ba06ee1ebe404ffacfdde139d0a9b3582972564f2b70793163f9d0e6e41225ee",
+   "size": 41564856
+  },
+  {
+   "nombre": "PuertaSporTV",
+   "paquete": "com.puertasport.tv.tvnativo",
+   "versionCode": 52,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/PuertaSporTV.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/puerta.png",
+   "sha256": "34d611b10a9a71667ccd8cbf646cf594243c660ca969631ff131566118a7862c",
+   "size": 11236517
+  },
+  {
+   "nombre": "RetroJuegos",
+   "paquete": "com.example.retrojuegos",
+   "versionCode": 5,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/RetroJuegos.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/retro.png",
+   "sha256": "5cfaab3b2fb840ad23a9efc6723b0507fca234a46496f74c52a35e7881223098",
+   "size": 60079702
+  },
+  {
+   "nombre": "Downloader",
+   "paquete": "com.saltamontes.downloader",
+   "versionCode": 9,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/Saltamontes.Downloader.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/downloader.png",
+   "sha256": "5aec0170527161b72531b3c0f38c2c7ecd6488a619f40a2c591e1703a38d3955",
+   "size": 275410
+  },
+  {
+   "nombre": "YouTube TV",
+   "paquete": "com.youtubetv.x1x",
+   "versionCode": 203,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/YouTube_TV.apk",
+   "sha256": "de32a2fb547eab2ca7977a03ddc58ba4b7bbc634b67f5d08aa64aa9baf49d708",
+   "size": 80138356
+  },
+  {
+   "nombre": "Melo TV 1.5.0-tv.2",
+   "paquete": "in.melo.tv",
+   "versionCode": 14,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/melo-tv-v1.5.0-tv.2/Melo-TV-v1.5.0-tv.2.apk",
+   "icono": "",
+   "sha256": "6b11d9042aeecec60ebdad049f713ffb696005dd03dfc6d7864ebd2777af79a2",
+   "size": 108202219
+  },
+  {
+   "nombre": "Xuper Hydra",
+   "paquete": "com.netxxus.hydra.v49920",
+   "versionCode": 49920,
+   "apk": "https://github.com/dispositivosmao-eng/MaoApps/releases/download/apps1/NX-Xuper-Hydra-4.99.20.apk",
+   "icono": "https://dispositivosmao-eng.github.io/MaoLauncher/iconos/xuper.png",
+   "nota": "Requiere cuenta Xuper (vinculacion gratis con QR desde el perfil)",
+   "sha256": "63691979394a0288c559d3ced50512efbb5232377f475a3feca943aa8057179f",
+   "size": 21560480
+  },
+  {
+   "nombre": "Kino TV",
+   "paquete": "com.arkiv.player.light",
+   "versionCode": 1419,
+   "apk": "https://github.com/kinotvapp/kino-light/releases/download/v0.9.99/kino.apk",
+   "sha256": "87d54c2dc90f0dff56caaa7517e3234f9cab892029ac64d309bc4009bd44c7b9",
+   "size": 19720979
+  }
+ ]
 }
